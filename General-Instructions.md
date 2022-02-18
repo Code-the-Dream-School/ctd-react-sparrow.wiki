@@ -68,4 +68,4 @@ Check the log to make sure your commit has been published:
 
 Create a pull request and submit:
 
-[View instructions](https://github.com/Code-the-Dream-School/common-instructions/blob/main/common/how-to-pull-request.md)
+[View instructions](https://github.com/Code-the-Dream-School/common-instructions/blob/main/common/how-to-pull-request-sq2-link.md)
