@@ -10,12 +10,12 @@ This lesson will teach you the following:
 - [ ]  Move the following files into the `components/` directory
      - [ ]  `AddTodoForm.js`
      - [ ]  `InputWithLabel.js`
-     - [ ]  `TodoContainer.js`
+     - [ ]  `TodoContainer.js` (stretch goal - you may not have this in your files)
      - [ ]  `TodoList.js`
      - [ ]  `TodoListItem.js`
      - [ ]  Any CSS modules associated with the components above
 - [ ]  Open `src/App.js`
-- [ ]  Update the import path for `TodoContainer.js`
+- [ ]  Update the import path for `TodoContainer.js` (stretch goal)
 
 ### Install Prop Types Library
 > If you're using NPM, run `npm install --save prop-types` instead
@@ -34,7 +34,7 @@ Documentation: https://reactjs.org/docs/typechecking-with-proptypes.html
 Repeat the steps above for each of the following components, be sure to use the appropriate key/value pairs depending on the `props` for each:
 
 - [ ]  `InputWithLabel.js`
-- [ ]  `TodoContainer.js`
+- [ ]  `TodoContainer.js` (stretch goal)
 - [ ]  `TodoList.js`
 - [ ]  `TodoListItem.js`
 
