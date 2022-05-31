@@ -9,7 +9,7 @@ This lesson will teach you the following:
 
      yarn add react-router-dom 
 
-Read documentation: https://reactrouter.com/web/guides/quick-start
+Read documentation: https://reactrouter.com/docs/en/v6/getting-started/overview
 
 ### Setup Router
 - [ ] Open `src/App.js`
